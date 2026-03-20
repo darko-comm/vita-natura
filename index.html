@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vita Natura - luksuzni odmor u srcu Hrvatskog zagorja. Smještaj u prirodi blizu Varaždina, savršen za bijeg od gradske vreve.">
+    <meta name="keywords" content="smještaj Varaždin, kuća za odmor, Hrvatsko zagorje, priroda, Vita Natura, luksuzni smještaj">
+    <meta name="author" content="Vita Natura">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vita Natura - Život u Prirodi | Varaždin">
+    <meta property="og:description" content="Luksuzni odmor u srcu Hrvatskog zagorja. Pronađite mir i opuštanje u našoj kući okruženoj prirodom.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./images/og-image.jpg">
+
+    <title>Vita Natura - Život u Prirodi | Varaždin</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <img src="./logo.png" alt="Vita Natura Logo" class="logo-image">
+            </a>
+            <div class="nav-right">
+                <div class="language-selector" id="languageSelector">
+                    <button class="lang-btn active" data-lang="hr" aria-label="Hrvatski">HR</button>
+                    <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+                    <button class="lang-btn" data-lang="de" aria-label="Deutsch">DE</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Otvori meni">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#pocetna" class="nav-link" data-i18n="nav-home">Početna</a></li>
+                <li><a href="#o-nama" class="nav-link" data-i18n="nav-about">O Nama</a></li>
+                <li><a href="#sadrzaji" class="nav-link" data-i18n="nav-amenities">Sadržaji</a></li>
+                <li><a href="#galerija" class="nav-link" data-i18n="nav-gallery">Galerija</a></li>
+                <li><a href="#lokacija" class="nav-link" data-i18n="nav-location">Lokacija</a></li>
+                <li><a href="mailto:steficamusulin@gmail.com?subject=Upit za rezervaciju - Vita Natura" class="nav-link btn-primary" data-i18n="nav-book">Rezerviraj</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="pocetna" class="hero">
+        <div class="hero-background">
+            <img src="./images/hero-bg.jpg" alt="Vita Natura - kuća za odmor" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-title-box">
+                <h1 class="hero-main-title">Vita Natura</h1>
+                <p class="hero-subtitle">Vaša oaza mira</p>
+            </div>
+            <div class="hero-badge booking-badge">
+                <div class="badge-content">
+                    <div class="booking-logo">
+                        <span class="booking-text">Booking</span><span class="booking-dot">.</span><span class="booking-com">com</span>
+                    </div>
+                    <div class="badge-divider"></div>
+                    <div class="badge-info">
+                        <div class="badge-rating">
+                            <span class="badge-label">Izuzetan</span>
+                            <div class="stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                        <div class="badge-score">9,9</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="o-nama" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="about-subtitle">O Nama</span>
+                <h2 class="section-title" data-i18n="about-title">Vaš Bijeg u Prirodu</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph" data-i18n="about-p1">
+                        Vita Natura nije samo kuća — to je iskustvo. Smještena usred zelenih krajolika Jalzabeta,
+                        ova privatna kuća za odmor nudi rijedak spoj potpune privatnosti i ugodnog luksuza.
+                    </p>
+                    <p class="about-paragraph" data-i18n="about-p2">
+                        Probudite se uz zvukove prirode, uživajte u jutarnjoj kavi dok sunce grije vrt,
+                        opustite se u toplini jacuzzija ili regenerirajte tijelo u saunom — sve to na jednome mjestu,
+                        samo za vas.
+                    </p>
+                    <p class="about-paragraph" data-i18n="about-p3">
+                        Idealno za parove, obitelji i manje grupe koji traže autentičan bijeg od vreve gradskog života.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="./image.png" alt="Vita Natura eksterijer" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="sadrzaji" class="amenities">
+        <div class="amenities-background">
+            <svg class="amenities-background-svg">
+                <defs>
+                    <filter id="blurMe">
+                        <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"/>
+                        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" result="goo"/>
+                        <feBlend in="SourceGraphic" in2="goo"/>
+                    </filter>
+                </defs>
+            </svg>
+            <div class="gradients-container" id="gradientsContainer">
+                <div class="gradient-blob gradient-blob-1"></div>
+                <div class="gradient-blob gradient-blob-2"></div>
+                <div class="gradient-blob gradient-blob-3"></div>
+                <div class="gradient-blob gradient-blob-4"></div>
+                <div class="gradient-blob gradient-blob-5"></div>
+                <div class="gradient-interactive" id="gradientInteractive"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="amenities-subtitle">Sadržaji</span>
+                <h2 class="section-title" data-i18n="amenities-title">Sve Što Vam Treba za Savršen Odmor</h2>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card" data-glow-color-1="#3a6b1e" data-glow-color-2="#8b7355" data-glow-color-3="#c9a961">
+                    <div class="amenity-card-glow"></div>
+                    <div class="amenity-card-glow-blur"></div>
+                    <div class="amenity-icon">🛏️</div>
+                    <h3 class="amenity-title" data-i18n="amenity1-title">Prostrane Spavaće Sobe</h3>
+                    <p class="amenity-description" data-i18n="amenity1-desc">
+                        Udobni kreveti s premium posteljinom, prirodno svjetlo i pogled na zelenilo
+                        za miran i osvježavajući san.
+                    </p>
+                </div>
+                <div class="amenity-card" data-glow-color-1="#c9a961" data-glow-color-2="#3a6b1e" data-glow-color-3="#8b7355">
+                    <div class="amenity-card-glow"></div>
+                    <div class="amenity-card-glow-blur"></div>
+                    <div class="amenity-icon">♨️</div>
+                    <h3 class="amenity-title" data-i18n="amenity2-title">Jacuzzi i Sauna</h3>
+                    <p class="amenity-description" data-i18n="amenity2-desc">
+                        Opustite se u privatnom jacuzziju ili uživajte u blagodatima saune.
+                        Savršena kombinacija za potpuno opuštanje tijela i uma.
+                    </p>
+                </div>
+                <div class="amenity-card" data-glow-color-1="#8b7355" data-glow-color-2="#c9a961" data-glow-color-3="#3a6b1e">
+                    <div class="amenity-card-glow"></div>
+                    <div class="amenity-card-glow-blur"></div>
+                    <div class="amenity-icon">🌿</div>
+                    <h3 class="amenity-title" data-i18n="amenity3-title">Privatna Terasa i Vrt</h3>
+                    <p class="amenity-description" data-i18n="amenity3-desc">
+                        Prostrana vanjska površina s vrtnim namještajem, savršena za jutarnju kavu
+                        ili večernje opuštanje pod zvijezdama.
+                    </p>
+                </div>
+                <div class="amenity-card" data-glow-color-1="#3a6b1e" data-glow-color-2="#c9a961" data-glow-color-3="#8b7355">
+                    <div class="amenity-card-glow"></div>
+                    <div class="amenity-card-glow-blur"></div>
+                    <div class="amenity-icon">❄️</div>
+                    <h3 class="amenity-title" data-i18n="amenity4-title">Klima Uređaj</h3>
+                    <p class="amenity-description" data-i18n="amenity4-desc">
+                        Moderni klima uređaji u svim prostorijama osiguravaju ugodnu temperaturu
+                        tokom cijele godine, bez obzira na vanjske uvjete.
+                    </p>
+                </div>
+                <div class="amenity-card" data-glow-color-1="#c9a961" data-glow-color-2="#8b7355" data-glow-color-3="#3a6b1e">
+                    <div class="amenity-card-glow"></div>
+                    <div class="amenity-card-glow-blur"></div>
+                    <div class="amenity-icon">📶</div>
+                    <h3 class="amenity-title" data-i18n="amenity5-title">Wi-Fi i Smart TV</h3>
+                    <p class="amenity-description" data-i18n="amenity5-desc">
+                        Brzi bežični internet i pametni televizor s pristupom streaming servisima
+                        za one trenutke kada želite biti povezani.
+                    </p>
+                </div>
+                <div class="amenity-card" data-glow-color-1="#8b7355" data-glow-color-2="#3a6b1e" data-glow-color-3="#c9a961">
+                    <div class="amenity-card-glow"></div>
+                    <div class="amenity-card-glow-blur"></div>
+                    <div class="amenity-icon">🅿️</div>
+                    <h3 class="amenity-title" data-i18n="amenity6-title">Besplatno Parkiranje</h3>
+                    <p class="amenity-description" data-i18n="amenity6-desc">
+                        Sigurno privatno parkiralište na vlastitom posjedu,
+                        s dovoljno mjesta za nekoliko vozila.
+                    </p>
+                </div>
+            </div>
+
+            <div class="amenities-extra">
+                <h3 class="extra-title" data-i18n="amenities-extra-title">Dodatno na Raspolaganju</h3>
+                <div class="extra-list">
+                    <span class="extra-item">🧺 Perilica rublja</span>
+                    <span class="extra-item">🍖 Roštilj</span>
+                    <span class="extra-item">☕ Kava i čaj</span>
+                    <span class="extra-item">🧴 Kupaonski pribor</span>
+                    <span class="extra-item">🎲 Društvene igre</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerija" class="gallery">
+        <div class="container-full">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="gallery-subtitle">Galerija</span>
+                <h2 class="section-title" data-i18n="gallery-title">Doživite Vita Natura</h2>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="exterior">
+                    <img src="./terasa.jpg" alt="Terasa s pogledom" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption" data-i18n="gallery-caption-1">Terasa</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <img src="./dvoriste.jpg" alt="Dvorište i vrt" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption" data-i18n="gallery-caption-2">Dvorište</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="./jacuzzi.jpeg" alt="Jacuzzi i sauna" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption" data-i18n="gallery-caption-3">Jacuzzi & Sauna</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="./spavaca.jpg" alt="Spavaća soba" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption" data-i18n="gallery-caption-4">Spavaća Soba</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <img src="./kuhinja.jpg" alt="Kuhinja" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption" data-i18n="gallery-caption-5">Kuhinja</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="./pogled.jpg" alt="Pogled na prirodu" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption" data-i18n="gallery-caption-6">Pogled</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="lokacija" class="location">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="location-subtitle">Lokacija</span>
+                <h2 class="section-title" data-i18n="location-title">U Srcu Hrvatskog Zagorja</h2>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <p class="lead" data-i18n="location-lead">
+                        Vita Natura smještena je u mirnom kutku Varaždinske županije,
+                        okružena bujnom vegetacijom i prirodnim ljepotama Zagorja.
+                    </p>
+                    <div class="location-highlights">
+                        <div class="location-item">
+                            <span class="location-icon">♨️</span>
+                            <div>
+                                <h4 data-i18n="location-item1-title">Varaždinske Toplice</h4>
+                                <p data-i18n="location-item1-desc">3 km • 5 min vožnje • Termalni spa centar</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">🏛️</span>
+                            <div>
+                                <h4 data-i18n="location-item2-title">Grad Varaždin</h4>
+                                <p data-i18n="location-item2-desc">20 km • 20 min vožnje • Barokni grad s bogatom kulturom</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">🏰</span>
+                            <div>
+                                <h4 data-i18n="location-item3-title">Trakošćan</h4>
+                                <p data-i18n="location-item3-desc">35 km • 35 min vožnje • Prekrasan dvorac iz 13. stoljeća</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">💆</span>
+                            <div>
+                                <h4 data-i18n="location-item4-title">Terme Tuhelj</h4>
+                                <p data-i18n="location-item4-desc">45 km • 40 min vožnje • Wellness i aquapark</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">✈️</span>
+                            <div>
+                                <h4 data-i18n="location-item5-title">Zagreb Aerodrom</h4>
+                                <p data-i18n="location-item5-desc">85 km • 1 sat vožnje • Međunarodna povezanost</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <span class="location-icon">🥾</span>
+                            <div>
+                                <h4 data-i18n="location-item6-title">Planinarske Staze</h4>
+                                <p data-i18n="location-item6-desc">U neposrednoj blizini • Ivančica, Strahinščica</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <div class="map-placeholder" id="map">
+                        <!-- Google Maps embed -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2769.8246583875547!2d16.472227776893654!3d46.23878057111612!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476603a723b12d37%3A0xb20ee5c5acb4a472!2sKu%C4%87a%20za%20odmor%20Vita%20Natura!5e0!3m2!1sen!2shr!4v1710950000000!5m2!1sen!2shr"
+                            width="100%"
+                            height="100%"
+                            style="border:0; border-radius: 12px;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Vita Natura Location Map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Booking Section -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="contact-subtitle">Kontakt i Rezervacija</span>
+                <h2 class="section-title" data-i18n="contact-title">Rezervirajte Svoj Bijeg u Prirodu</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="lead" data-i18n="contact-lead">
+                        Spremni ste za nezaboravan odmor? Kontaktirajte nas i rezervirajte svoj boravak u Vita Natura.
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <span class="method-icon">📧</span>
+                            <div>
+                                <h4 data-i18n="contact-email">Email</h4>
+                                <a href="mailto:steficamusulin@gmail.com">steficamusulin@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon">📱</span>
+                            <div>
+                                <h4 data-i18n="contact-phone">Telefon</h4>
+                                <a href="tel:+385915178445">+385 91 517 8445</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon">💬</span>
+                            <div>
+                                <h4 data-i18n="contact-whatsapp">WhatsApp</h4>
+                                <a href="https://wa.me/385915178445" target="_blank" data-i18n="contact-whatsapp-link">Pošaljite poruku</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-platforms">
+                        <h4 data-i18n="contact-platforms">Rezervirajte putem</h4>
+                        <div class="platform-links">
+                            <a href="https://www.booking.com/hotel/hr/vita-natura-rukljevina.hr.html?aid=356980&label=gog235jc-10CAsoZUIWdml0YS1uYXR1cmEtcnVrbGpldmluYUgQWANoDogBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCxN70zQbAAgHSAiQ2NTlmYjE0My0zN2FmLTQwZTYtOGQyOC1mMDRiYWM2NjFjZGXYAgHgAgE&sid=b34b1ef6473a3f426319d1cf95551cf1&dest_id=-91873&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1774006087&srpvid=ce9850a223a80ca3&type=total&ucfs=1" class="platform-link" target="_blank" rel="noopener noreferrer">
+                                <span>Booking.com</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" action="mailto:steficamusulin@gmail.com" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name" data-i18n="form-name">Ime i Prezime *</label>
+                            <input type="text" id="name" name="Ime i Prezime" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="form-email">Email *</label>
+                            <input type="email" id="email" name="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-i18n="form-phone">Telefon</label>
+                            <input type="tel" id="phone" name="Telefon">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin" data-i18n="form-checkin">Dolazak *</label>
+                                <input type="date" id="checkin" name="Dolazak" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout" data-i18n="form-checkout">Odlazak *</label>
+                                <input type="date" id="checkout" name="Odlazak" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests" data-i18n="form-guests">Broj Gostiju *</label>
+                            <select id="guests" name="Broj gostiju" required>
+                                <option value="" data-i18n="form-guests-select">Odaberite...</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form-message">Poruka</label>
+                            <textarea id="message" name="Poruka" rows="4" data-i18n-placeholder="form-message-placeholder" placeholder="Recite nam nešto o vašim planovima ili posebnim zahtjevima..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" data-i18n="form-submit">Pošaljite Upit</button>
+                        <p class="form-note" data-i18n="form-required">* Obavezna polja</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <span class="logo-text">Vita Natura</span>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer-tagline">Odmor u prirodi, odmor u miru.</p>
+                </div>
+                <nav class="footer-nav">
+                    <a href="#pocetna" data-i18n="nav-home">Početna</a>
+                    <a href="#o-nama" data-i18n="nav-about">O Nama</a>
+                    <a href="#sadrzaji" data-i18n="nav-amenities">Sadržaji</a>
+                    <a href="#galerija" data-i18n="nav-gallery">Galerija</a>
+                    <a href="#lokacija" data-i18n="nav-location">Lokacija</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/holidayhome_vitanatura/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/holidayhomevitanatura/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer-copyright">&copy; 2024 Vita Natura. Sva prava pridržana.</p>
+                <p class="footer-location">📍 Rukljevina 15/15, 42223 Rukljevina, Hrvatska</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Povratak na vrh">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
